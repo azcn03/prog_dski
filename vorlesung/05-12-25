@@ -1,0 +1,32 @@
+import time
+a, b = 4, 0
+
+aktuelle_zeit = time.time()
+print(str(aktuelle_zeit))
+class Logger:
+    def __enter__(self):
+        # TODO:
+        # Open a file "mylog.txt" in append mode
+        # write log entry indicating the system time of the function call 
+        # remember time in class (self)
+        # Close file
+        f = open("mylog.txt","a")
+        aktuelle_zeit = time.time()
+        print(str(aktuelle_zeit))
+        f.write(f"{str(aktuelle_zeit)}")
+        print("Now logging ...")
+        f.close()
+        pass
+
+    def __exit__(self, exc_type, exc_val, exc_tb):
+        # TODO:
+        # Open file "mylog.txt" in append mode
+        # write log entry indiciating the system time of the completion 
+        # write how long it took
+        # close file
+        f = open("mylog.txt","a")
+        aktuelle_zeit = time.time()
+        f.write(str(aktuelle_zeit))
+        print(f"Logger done")
+        f.close()
+        pass

@@ -1,0 +1,16 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+.venv/
+env/
+venv/
+ENV/
+
+# Environment Variables (Sicherheit!)
+.env
+
+# VS Code Settings (optional, meistens will man die nicht teilen)
+.vscode/
